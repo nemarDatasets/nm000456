@@ -1,0 +1,3 @@
+onset	duration	trial_type	event_text	sleep_stage	medication	dose	dose_unit	response	response_onset	source
+10057.0	n/a	medication	n/a	n/a	Mesalamine CP24 0.75 g	0.75	g	n/a	n/a	medications.csv
+10057.0	n/a	medication	n/a	n/a	metFORMIN tablet 500 mg	500.0	mg	n/a	n/a	medications.csv

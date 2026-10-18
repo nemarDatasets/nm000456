@@ -62,3 +62,24 @@ lobe-level localisation and laterality only).
 The two SEEG subjects have `electrodes.tsv` (contact names from the EDF labels, `group` = shaft prefix, x/y/z = n/a) and
 `coordsystem.json` (space Other, unknown): no electrode localisation is public for them. events.tsv `event_text` holds the
 source free text; `response_onset` is the patient's platform response time in seconds from the EDF start.
+
+## Event onsets on the stored-data time axis (corrected 2026-10-19, version 1.0.3)
+
+Up to version 1.0.2, `onset` was the wall-clock time from the EDF header start time. EDF readers (MNE-Python, used by
+mne-bids and EEGDash) do not use that clock: they read the data records back to back from the first stored sample,
+so in the 51 EDF+D files every gap (sourcedata/edf_discontinuities.tsv; up to 17,943 s each) is removed from the time axis,
+and in EDF+ files the first data record can start up to 1 s after the header start time. The released onsets were
+therefore late by the sum of the earlier gaps (events after the first gap) and by the first-record offset, and 7 events in
+6 files lay after the end of the stored data (for example 59,378.6 s in a file with 54,850 s of data). Since version 1.0.3,
+`onset` is in seconds from the first stored sample on that axis, computed from the EDF+ time-keeping annotations of the
+data records: onset = stored start of the data segment + (wall-clock onset - wall-clock start of the segment). The segments
+were read from the files on 2026-10-19 (the record onsets at every jump, found by bisection over all data records); they agree
+with sourcedata/edf_discontinuities.tsv for all 51 EDF+D files. The released value is kept in the new column
+`onset_wallclock` (all files). `response_onset` stays on the wall clock (compare it with `onset_wallclock`).
+
+Changed: 917 onsets in 54 files (EDF+D: all rows after the first gap and, by the
+first-record offset, rows before it; 4 EDF+C files with the first record 0.31-0.79 s after the header start); plain EDF
+files and EDF+ files whose first record starts at the header time are unchanged apart from the new column.
+3 rows whose wall-clock onset lies inside a gap (no data) are removed and kept verbatim in `sourcedata/events-removed-2026-10-19/`.
+No event with a duration spans a gap or runs past the end of the data.
+Signal files and `RecordingDuration` (still the wall-clock span, see `RecordingDurationNote`) are unchanged.

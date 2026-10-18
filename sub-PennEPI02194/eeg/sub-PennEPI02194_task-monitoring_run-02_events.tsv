@@ -1,20 +1,20 @@
-onset	duration	trial_type	event_text	sleep_stage	medication	dose	dose_unit	response	response_onset	source
-1251.117	n/a	sleep_stage	n/a	N2	n/a	n/a	n/a	n/a	n/a	sleep.csv
-13773.0	n/a	medication	n/a	n/a	varenicline tablet 1 mg	1.0	mg	n/a	n/a	medications.csv
-13773.0	n/a	medication	n/a	n/a	levETIRAcetam tablet 750 mg	750.0	mg	n/a	n/a	medications.csv
-13773.0	n/a	medication	n/a	n/a	enoxaparin 40 MG/0.4ML injection 40 mg	40.0	mg	n/a	n/a	medications.csv
-13833.0	n/a	medication	n/a	n/a	hydrochloroTHIAZIDE tablet 25 mg	25.0	mg	n/a	n/a	medications.csv
-28976.023	n/a	sleep_stage	n/a	N2	n/a	n/a	n/a	n/a	n/a	sleep.csv
-31372.125	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv
-32056.375	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv
-42873.0	n/a	medication	n/a	n/a	varenicline tablet 1 mg	1.0	mg	n/a	n/a	medications.csv
-42873.0	n/a	medication	n/a	n/a	nicotine 14 MG/24HR patch 1 patch	1.0	patch	n/a	n/a	medications.csv
-42965.843	n/a	sleep_stage	n/a	Wake	n/a	n/a	n/a	n/a	n/a	sleep.csv
-52653.0	n/a	medication	n/a	n/a	enoxaparin 40 MG/0.4ML injection 40 mg	40.0	mg	n/a	n/a	medications.csv
-61491.554	n/a	sleep_stage	n/a	N2	n/a	n/a	n/a	n/a	n/a	sleep.csv
-63235.367	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv
-63407.351	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv
-69419.937	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv
-70591.031	n/a	sleep_stage	n/a	N2	n/a	n/a	n/a	n/a	n/a	sleep.csv
-72533.046	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv
-78504.382	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv
+onset	duration	trial_type	event_text	sleep_stage	medication	dose	dose_unit	response	response_onset	source	onset_wallclock
+1251.0936	n/a	sleep_stage	n/a	N2	n/a	n/a	n/a	n/a	n/a	sleep.csv	1251.117
+13772.9766	n/a	medication	n/a	n/a	varenicline tablet 1 mg	1.0	mg	n/a	n/a	medications.csv	13773.0
+13772.9766	n/a	medication	n/a	n/a	levETIRAcetam tablet 750 mg	750.0	mg	n/a	n/a	medications.csv	13773.0
+13772.9766	n/a	medication	n/a	n/a	enoxaparin 40 MG/0.4ML injection 40 mg	40.0	mg	n/a	n/a	medications.csv	13773.0
+13832.9766	n/a	medication	n/a	n/a	hydrochloroTHIAZIDE tablet 25 mg	25.0	mg	n/a	n/a	medications.csv	13833.0
+28975.9996	n/a	sleep_stage	n/a	N2	n/a	n/a	n/a	n/a	n/a	sleep.csv	28976.023
+31372.1016	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv	31372.125
+32056.3516	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv	32056.375
+42872.9766	n/a	medication	n/a	n/a	varenicline tablet 1 mg	1.0	mg	n/a	n/a	medications.csv	42873.0
+42872.9766	n/a	medication	n/a	n/a	nicotine 14 MG/24HR patch 1 patch	1.0	patch	n/a	n/a	medications.csv	42873.0
+42965.8196	n/a	sleep_stage	n/a	Wake	n/a	n/a	n/a	n/a	n/a	sleep.csv	42965.843
+52623.1289	n/a	medication	n/a	n/a	enoxaparin 40 MG/0.4ML injection 40 mg	40.0	mg	n/a	n/a	medications.csv	52653.0
+61461.6829	n/a	sleep_stage	n/a	N2	n/a	n/a	n/a	n/a	n/a	sleep.csv	61491.554
+63205.4959	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv	63235.367
+63377.4799	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv	63407.351
+69390.0659	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv	69419.937
+70561.1599	n/a	sleep_stage	n/a	N2	n/a	n/a	n/a	n/a	n/a	sleep.csv	70591.031
+72503.1749	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv	72533.046
+78474.5109	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv	78504.382

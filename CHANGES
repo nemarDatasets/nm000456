@@ -1,3 +1,7 @@
+1.0.3 2026-10-19
+  - events.tsv: onset now in seconds from the first stored sample (EDF data-record time axis used by EDF readers): EDF+D gaps and the EDF+ first-record offset removed, from the TAL record onsets; 917 onsets changed; the released wall-clock onset kept in the new column onset_wallclock; 3 rows inside recording gaps moved verbatim to sourcedata/events-removed-2026-10-19/. task-monitoring_events.json updated. Signal files unchanged.
+  - README.md: section "Event onsets on the stored-data time axis".
+
 1.0.2 2026-10-16
   - Replace the citation-style Name with the descriptive dataset title supported by the README and the prior public dataset description.
 

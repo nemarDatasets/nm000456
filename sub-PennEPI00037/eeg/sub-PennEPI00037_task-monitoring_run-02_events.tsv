@@ -1,24 +1,24 @@
-onset	duration	trial_type	event_text	sleep_stage	medication	dose	dose_unit	response	response_onset	source
-3356.062	n/a	sleep_stage	n/a	Wake	n/a	n/a	n/a	n/a	n/a	sleep.csv
-9941.0	n/a	medication	n/a	n/a	levETIRAcetam tablet 2,000 mg	2000.0	mg	n/a	n/a	medications.csv
-10061.0	n/a	medication	n/a	n/a	lamoTRIgine tablet 300 mg	300.0	mg	n/a	n/a	medications.csv
-19537.582	n/a	patient_event	Patient Event	n/a	n/a	n/a	n/a	n/a	n/a	patient_events.csv
-42221.0	n/a	medication	n/a	n/a	enoxaparin 40 MG/0.4ML injection 40 mg	40.0	mg	n/a	n/a	medications.csv
-47340.484	n/a	sleep_stage	n/a	Wake	n/a	n/a	n/a	n/a	n/a	sleep.csv
-48570.445	120.672	seizure	n/a	n/a	n/a	n/a	n/a	n/a	n/a	seizure_events.csv
-48590.007	n/a	patient_event	Patient Event	n/a	n/a	n/a	n/a	n/a	n/a	patient_events.csv
-48593.847	n/a	patient_event	Patient Event	n/a	n/a	n/a	n/a	n/a	n/a	patient_events.csv
-48821.0	n/a	medication	n/a	n/a	LORAZepam 2 mg/mL injection 2 mg	2.0	mg	n/a	n/a	medications.csv
-57821.0	n/a	medication	n/a	n/a	levETIRAcetam tablet 1,000 mg	1000.0	mg	n/a	n/a	medications.csv
-57821.0	n/a	medication	n/a	n/a	lamoTRIgine tablet 400 mg	400.0	mg	n/a	n/a	medications.csv
-61395.539	n/a	sleep_stage	n/a	N1	n/a	n/a	n/a	n/a	n/a	sleep.csv
-62226.367	n/a	sleep_stage	n/a	N1	n/a	n/a	n/a	n/a	n/a	sleep.csv
-67447.214	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv
-67528.734	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv
-67647.527	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv
-67684.812	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv
-68170.39	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv
-68539.007	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv
-75340.199	n/a	sleep_stage	n/a	N1	n/a	n/a	n/a	n/a	n/a	sleep.csv
-75711.003	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv
-81051.664	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv
+onset	duration	trial_type	event_text	sleep_stage	medication	dose	dose_unit	response	response_onset	source	onset_wallclock
+3355.1401	n/a	sleep_stage	n/a	Wake	n/a	n/a	n/a	n/a	n/a	sleep.csv	3356.062
+9940.0781	n/a	medication	n/a	n/a	levETIRAcetam tablet 2,000 mg	2000.0	mg	n/a	n/a	medications.csv	9941.0
+10060.0781	n/a	medication	n/a	n/a	lamoTRIgine tablet 300 mg	300.0	mg	n/a	n/a	medications.csv	10061.0
+19536.6601	n/a	patient_event	Patient Event	n/a	n/a	n/a	n/a	n/a	n/a	patient_events.csv	19537.582
+42220.0781	n/a	medication	n/a	n/a	enoxaparin 40 MG/0.4ML injection 40 mg	40.0	mg	n/a	n/a	medications.csv	42221.0
+47339.5621	n/a	sleep_stage	n/a	Wake	n/a	n/a	n/a	n/a	n/a	sleep.csv	47340.484
+48544.6325	120.672	seizure	n/a	n/a	n/a	n/a	n/a	n/a	n/a	seizure_events.csv	48570.445
+48564.1945	n/a	patient_event	Patient Event	n/a	n/a	n/a	n/a	n/a	n/a	patient_events.csv	48590.007
+48568.0345	n/a	patient_event	Patient Event	n/a	n/a	n/a	n/a	n/a	n/a	patient_events.csv	48593.847
+48795.1875	n/a	medication	n/a	n/a	LORAZepam 2 mg/mL injection 2 mg	2.0	mg	n/a	n/a	medications.csv	48821.0
+57795.1875	n/a	medication	n/a	n/a	levETIRAcetam tablet 1,000 mg	1000.0	mg	n/a	n/a	medications.csv	57821.0
+57795.1875	n/a	medication	n/a	n/a	lamoTRIgine tablet 400 mg	400.0	mg	n/a	n/a	medications.csv	57821.0
+61369.7265	n/a	sleep_stage	n/a	N1	n/a	n/a	n/a	n/a	n/a	sleep.csv	61395.539
+62200.5545	n/a	sleep_stage	n/a	N1	n/a	n/a	n/a	n/a	n/a	sleep.csv	62226.367
+67421.4015	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv	67447.214
+67502.9215	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv	67528.734
+67621.7145	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv	67647.527
+67658.9995	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv	67684.812
+68144.5775	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv	68170.39
+68513.1945	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv	68539.007
+75314.3865	n/a	sleep_stage	n/a	N1	n/a	n/a	n/a	n/a	n/a	sleep.csv	75340.199
+75685.1905	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv	75711.003
+81025.8515	n/a	sleep_stage	n/a	REM	n/a	n/a	n/a	n/a	n/a	sleep.csv	81051.664

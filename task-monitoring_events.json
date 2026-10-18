@@ -1,10 +1,10 @@
 {
   "onset": {
-    "Description": "Seconds from the EDF start time (header start, wall clock) to the event, computed from the deposit annotation CSV timestamps before date scrubbing. For EDF+D (discontinuous) files this is wall-clock time, not sample count (gaps: sourcedata/edf_discontinuities.tsv).",
+    "Description": "Seconds from the first stored data sample of the EDF file, on the time axis of the stored data records (the axis of EDF readers such as MNE-Python: the data records are read back to back, so EDF+D gaps are removed and the first record is time 0). Since version 1.0.3; up to 1.0.2 this column held onset_wallclock.",
     "Units": "s"
   },
   "duration": {
-    "Description": "Stop minus start where the source gives a stop time, else n/a.",
+    "Description": "Stop minus start where the source gives a stop time, else n/a; for an event that spans an EDF+D gap, the stored data time it covers (gap removed).",
     "Units": "s"
   },
   "trial_type": {
@@ -36,10 +36,14 @@
     "Description": "databricks_events.csv classified_response"
   },
   "response_onset": {
-    "Description": "databricks_events.csv response_time (when the patient answered the platform's seizure query), as seconds from the EDF start time, like onset. The absolute timestamp stays only in sourcedata/annots (day set to 01). May exceed the recording span.",
+    "Description": "databricks_events.csv response_time (when the patient answered the platform's seizure query), as seconds from the EDF header start time (wall clock), like onset_wallclock (not like onset). The absolute timestamp stays only in sourcedata/annots (day set to 01). May exceed the recording span.",
     "Units": "s"
   },
   "source": {
     "Description": "Source CSV in raw_data/annots/<PennEPI id>/ (scrubbed copy in sourcedata/annots/)."
+  },
+  "onset_wallclock": {
+    "Description": "Seconds from the EDF header start time (wall clock) to the event, computed from the deposit annotation CSV timestamps before date scrubbing (the onset column of versions <= 1.0.2). For EDF+D files this includes the recording gaps (sourcedata/edf_discontinuities.tsv) and for EDF+ files the offset of the first data record from the header start time.",
+    "Units": "s"
   }
 }

@@ -1,0 +1,2 @@
+onset	duration	trial_type	event_text	sleep_stage	medication	dose	dose_unit	response	response_onset	source
+44966.0	234.0	platform_annotation	Seizure event detected	n/a	n/a	n/a	n/a	no	45578.879	databricks_events.csv

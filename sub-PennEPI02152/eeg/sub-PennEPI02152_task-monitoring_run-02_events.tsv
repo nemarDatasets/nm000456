@@ -1,29 +1,29 @@
-onset	duration	trial_type	event_text	sleep_stage	medication	dose	dose_unit	response	response_onset	source
-3902.308	433.305	seizure	n/a	n/a	n/a	n/a	n/a	n/a	n/a	seizure_events.csv
-3934.0	n/a	patient_event	Patient Event	n/a	n/a	n/a	n/a	n/a	n/a	patient_events.csv
-7181.0	n/a	medication	n/a	n/a	midazolam 1 mg/mL injection 5 mg	5.0	mg	n/a	n/a	medications.csv
-9881.0	n/a	medication	n/a	n/a	apixaban tablet 5 mg	5.0	mg	n/a	n/a	medications.csv
-9881.0	n/a	medication	n/a	n/a	Mesalamine CP24 0.75 g	0.75	g	n/a	n/a	medications.csv
-9881.0	n/a	medication	n/a	n/a	lacosamide tablet 100 mg	100.0	mg	n/a	n/a	medications.csv
-9941.0	n/a	medication	n/a	n/a	polyethylene glycol packet 17 g	17.0	g	n/a	n/a	medications.csv
-9941.0	n/a	medication	n/a	n/a	metFORMIN tablet 500 mg	500.0	mg	n/a	n/a	medications.csv
-9941.0	n/a	medication	n/a	n/a	metoprolol SUCCINATE ER split tablet 12.5 mg	12.5	mg	n/a	n/a	medications.csv
-14920.699	45.234	seizure	n/a	n/a	n/a	n/a	n/a	n/a	n/a	seizure_events.csv
-14941.777	n/a	patient_event	Patient Event	n/a	n/a	n/a	n/a	n/a	n/a	patient_events.csv
-18705.292	35.813	seizure	n/a	n/a	n/a	n/a	n/a	n/a	n/a	seizure_events.csv
-18719.871	n/a	patient_event	Patient Event	n/a	n/a	n/a	n/a	n/a	n/a	patient_events.csv
-24248.269	68.875	seizure	n/a	n/a	n/a	n/a	n/a	n/a	n/a	seizure_events.csv
-24265.949	n/a	patient_event	Patient Event	n/a	n/a	n/a	n/a	n/a	n/a	patient_events.csv
-26441.0	n/a	medication	n/a	n/a	midazolam 1 mg/mL injection 5 mg	5.0	mg	n/a	n/a	medications.csv
-26501.0	n/a	medication	n/a	n/a	vitamin B-12 tablet 3,000 mcg	3000.0	mcg	n/a	n/a	medications.csv
-29034.097	n/a	sleep_stage	n/a	N3	n/a	n/a	n/a	n/a	n/a	sleep.csv
-30294.246	n/a	sleep_stage	n/a	Wake	n/a	n/a	n/a	n/a	n/a	sleep.csv
-34142.175	n/a	sleep_stage	n/a	Wake	n/a	n/a	n/a	n/a	n/a	sleep.csv
-38472.253	75.024	seizure	n/a	n/a	n/a	n/a	n/a	n/a	n/a	seizure_events.csv
-38492.128	n/a	patient_event	Patient Event	n/a	n/a	n/a	n/a	n/a	n/a	patient_events.csv
-44321.0	n/a	medication	n/a	n/a	ondansetron 4 mg/2 mL injection 4 mg	4.0	mg	n/a	n/a	medications.csv
-50681.0	n/a	medication	n/a	n/a	lacosamide tablet 100 mg	100.0	mg	n/a	n/a	medications.csv
-50681.0	n/a	medication	n/a	n/a	cyclobenzaprine tablet 5 mg	5.0	mg	n/a	n/a	medications.csv
-50681.0	n/a	medication	n/a	n/a	atorvastatin tablet 40 mg	40.0	mg	n/a	n/a	medications.csv
-50681.0	n/a	medication	n/a	n/a	perampanel tablet 12 mg	12.0	mg	n/a	n/a	medications.csv
-50681.0	n/a	medication	n/a	n/a	apixaban tablet 5 mg	5.0	mg	n/a	n/a	medications.csv
+onset	duration	trial_type	event_text	sleep_stage	medication	dose	dose_unit	response	response_onset	source	onset_wallclock
+3875.7572	433.305	seizure	n/a	n/a	n/a	n/a	n/a	n/a	n/a	seizure_events.csv	3902.308
+3907.4492	n/a	patient_event	Patient Event	n/a	n/a	n/a	n/a	n/a	n/a	patient_events.csv	3934.0
+7154.4492	n/a	medication	n/a	n/a	midazolam 1 mg/mL injection 5 mg	5.0	mg	n/a	n/a	medications.csv	7181.0
+9798.1797	n/a	medication	n/a	n/a	apixaban tablet 5 mg	5.0	mg	n/a	n/a	medications.csv	9881.0
+9798.1797	n/a	medication	n/a	n/a	Mesalamine CP24 0.75 g	0.75	g	n/a	n/a	medications.csv	9881.0
+9798.1797	n/a	medication	n/a	n/a	lacosamide tablet 100 mg	100.0	mg	n/a	n/a	medications.csv	9881.0
+9858.1797	n/a	medication	n/a	n/a	polyethylene glycol packet 17 g	17.0	g	n/a	n/a	medications.csv	9941.0
+9858.1797	n/a	medication	n/a	n/a	metFORMIN tablet 500 mg	500.0	mg	n/a	n/a	medications.csv	9941.0
+9858.1797	n/a	medication	n/a	n/a	metoprolol SUCCINATE ER split tablet 12.5 mg	12.5	mg	n/a	n/a	medications.csv	9941.0
+14684.6873	45.234	seizure	n/a	n/a	n/a	n/a	n/a	n/a	n/a	seizure_events.csv	14920.699
+14705.7653	n/a	patient_event	Patient Event	n/a	n/a	n/a	n/a	n/a	n/a	patient_events.csv	14941.777
+18469.2803	35.813	seizure	n/a	n/a	n/a	n/a	n/a	n/a	n/a	seizure_events.csv	18705.292
+18483.8593	n/a	patient_event	Patient Event	n/a	n/a	n/a	n/a	n/a	n/a	patient_events.csv	18719.871
+23987.5463	68.875	seizure	n/a	n/a	n/a	n/a	n/a	n/a	n/a	seizure_events.csv	24248.269
+24005.2263	n/a	patient_event	Patient Event	n/a	n/a	n/a	n/a	n/a	n/a	patient_events.csv	24265.949
+26180.2773	n/a	medication	n/a	n/a	midazolam 1 mg/mL injection 5 mg	5.0	mg	n/a	n/a	medications.csv	26441.0
+26240.2773	n/a	medication	n/a	n/a	vitamin B-12 tablet 3,000 mcg	3000.0	mcg	n/a	n/a	medications.csv	26501.0
+28773.3743	n/a	sleep_stage	n/a	N3	n/a	n/a	n/a	n/a	n/a	sleep.csv	29034.097
+30033.5233	n/a	sleep_stage	n/a	Wake	n/a	n/a	n/a	n/a	n/a	sleep.csv	30294.246
+33856.6984	n/a	sleep_stage	n/a	Wake	n/a	n/a	n/a	n/a	n/a	sleep.csv	34142.175
+38186.7764	75.024	seizure	n/a	n/a	n/a	n/a	n/a	n/a	n/a	seizure_events.csv	38472.253
+38206.6514	n/a	patient_event	Patient Event	n/a	n/a	n/a	n/a	n/a	n/a	patient_events.csv	38492.128
+44009.8555	n/a	medication	n/a	n/a	ondansetron 4 mg/2 mL injection 4 mg	4.0	mg	n/a	n/a	medications.csv	44321.0
+50369.8555	n/a	medication	n/a	n/a	lacosamide tablet 100 mg	100.0	mg	n/a	n/a	medications.csv	50681.0
+50369.8555	n/a	medication	n/a	n/a	cyclobenzaprine tablet 5 mg	5.0	mg	n/a	n/a	medications.csv	50681.0
+50369.8555	n/a	medication	n/a	n/a	atorvastatin tablet 40 mg	40.0	mg	n/a	n/a	medications.csv	50681.0
+50369.8555	n/a	medication	n/a	n/a	perampanel tablet 12 mg	12.0	mg	n/a	n/a	medications.csv	50681.0
+50369.8555	n/a	medication	n/a	n/a	apixaban tablet 5 mg	5.0	mg	n/a	n/a	medications.csv	50681.0
